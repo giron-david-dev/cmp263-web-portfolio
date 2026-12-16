@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!-- This link connects the HTML page to the CSS file. -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="A researched comparison of MEAN, MERN, MEVN, and LAMP web development stacks, with component explanations and MLA works cited.">
+        <title>Frameworks for Web Development | David Giron</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body id="top">
+        <header>
+            <h1>Frameworks for Web Development</h1>
+            <p>Comparing MEAN, MERN, MEVN, and LAMP: the technologies behind the interface, the server, and the data.</p>
+            <p>David Giron · Professor Tirrito · 18 October 2026</p>
+            <nav aria-label="Page navigation"><a href="#comparison">Compare</a><a href="#highlights">Highlights</a><a href="#stack-details">Stack details</a><a href="#works-cited">Works cited</a>
+            </nav>
+        </header>
+        <main id="main">
+            <section id="comparison">
+                <h2 id="comparison-title">Stack Comparison Chart</h2>
+                <p>A stack combines tools that work together to deliver a website or application. The following chart compares the four stacks:MEAN, MERN, MEVN, and LAMP. The chart is organized by category, with each row showing the components and characteristics of each stack.</p>
+                <section class="table-scroll" aria-label="Four-column stack comparison, scroll horizontally on small screens" tabindex="0">
+                    <!-- Four columns: one for each stack. -->
+                <table>
+                        <caption>MEAN vs. MERN vs. MEVN vs. LAMP</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">MEAN</th>
+                                <th scope="col">MERN</th>
+                                <th scope="col">MEVN</th>
+                                <th scope="col">LAMP</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Components</strong><br>MongoDB · Express · Angular · Node.js</td>
+                                <td><strong>Components</strong><br>MongoDB · Express · React · Node.js</td>
+                                <td><strong>Components</strong><br>MongoDB · Express · Vue · Node.js</td>
+                                <td><strong>Components</strong><br>Linux · Apache · MySQL · PHP</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Browser interface</strong><br>Angular framework</td>
+                                <td><strong>Browser interface</strong><br>React UI library</td>
+                                <td><strong>Browser interface</strong><br>Vue framework</td>
+                                <td><strong>Browser interface</strong><br>No required frontend framework; HTML, CSS, and optional JavaScript</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Server application</strong><br>Express running on Node.js</td>
+                                <td><strong>Server application</strong><br>Express running on Node.js</td>
+                                <td><strong>Server application</strong><br>Express running on Node.js</td>
+                                <td><strong>Server application</strong><br>PHP application served through Apache on Linux</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Database</strong><br>MongoDB: document-oriented, BSON data</td>
+                                <td><strong>Database</strong><br>MongoDB: document-oriented, BSON data</td>
+                                <td><strong>Database</strong><br>MongoDB: document-oriented, BSON data</td>
+                                <td><strong>Database</strong><br>MySQL: relational tables and SQL</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Main languages</strong><br>JavaScript; modern Angular commonly uses TypeScript</td>
+                                <td><strong>Main languages</strong><br>JavaScript or TypeScript; commonly JSX/TSX</td>
+                                <td><strong>Main languages</strong><br>JavaScript or TypeScript; HTML-like templates</td>
+                                <td><strong>Main languages</strong><br>PHP and SQL, plus browser HTML/CSS/JavaScript</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Interface approach</strong><br>Integrated tools for components, routing, and forms</td>
+                                <td><strong>Interface approach</strong><br>Reusable components; additional tools selected as needed</td>
+                                <td><strong>Interface approach</strong><br>Reactive components; can be adopted incrementally</td>
+                                <td><strong>Interface approach</strong><br>Often server-generated pages; JavaScript can add interactivity</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Potential strength</strong><br>Consistent structure for a team</td>
+                                <td><strong>Potential strength</strong><br>Flexible interface composition</td>
+                                <td><strong>Potential strength</strong><br>Flexible adoption and familiar template syntax</td>
+                                <td><strong>Potential strength</strong><br>Established server-side web development approach</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Tradeoff to consider</strong><br>More framework concepts to learn</td>
+                                <td><strong>Tradeoff to consider</strong><br>More decisions about supporting libraries</td>
+                                <td><strong>Tradeoff to consider</strong><br>Team must agree on component and application conventions</td>
+                                <td><strong>Tradeoff to consider</strong><br>Multiple languages and server components to understand</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Illustrative project fit</strong><br>A form-heavy administration portal</td>
+                                <td><strong>Illustrative project fit</strong><br>An interactive content feed</td>
+                                <td><strong>Illustrative project fit</strong><br>An interactive catalog or dashboard</td>
+                                <td><strong>Illustrative project fit</strong><br>A database-backed content website</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+                <p>Technical basis: <a href="#source-mean">MongoDB, “What Is the MEAN Stack?”</a>; <a href="#source-mern">MongoDB, “MERN Stack Explained”</a>; <a href="#source-angular">Angular</a>; <a href="#source-react">React</a>; <a href="#source-vue">Vue.js</a>; <a href="#source-aws">Amazon Web Services</a>.</p>
+            </section>
+            <section id="highlights">
+                <h2 id="highlights-title">Quick Comparison Highlights</h2>
+                <ul>
+                    <li><strong>Same backend, different frontend.</strong> MEAN, MERN, and MEVN share MongoDB, Express, and Node.js. Angular, React, and Vue distinguish their interfaces. <a href="#source-mean">(“What Is the MEAN Stack?”)</a></li>
+                    <li><strong>A different kind of acronym.</strong> LAMP names Linux and Apache, but does not choose a browser UI framework. The JavaScript stack acronyms do not specify an operating system. <a href="#source-aws">(“What Is a LAMP Stack?”)</a></li>
+                    <li><strong>Documents versus tables.</strong> MongoDB stores BSON documents; LAMP’s MySQL uses relational tables. The application’s data model matters when choosing between them. <a href="#source-mern">(“MERN Stack Explained”)</a>; <a href="#source-aws">(“What Is a LAMP Stack?”)</a></li>
+                    <li><strong>Variety of options.</strong> Choose based on project needs and team experience. The stack name alone does not establish application speed, security, or quality.</li>
+                </ul>
+            </section>
+            <aside>
+                <h2 id="terminology">A stack is structured around multiple technologies.</h2>
+                <p>Angular and Vue are frontend frameworks, React is a UI library, Express is a server framework, and Node.js is a runtime. A stack combines these kinds of tools with a database.</p>
+            </aside>
+            <section id="stack-details">
+                <h2 id="details-title">About Each Stack</h2>
+                <article id="mean">
+                    <h3>MEAN Stack</h3>
+                    <p>MEAN combines MongoDB, Express, Angular, and Node.js. MongoDB supplies the database, Express handles application requests, Angular presents the interface, and Node.js runs server-side JavaScript. <a href="#source-mean">(“What Is the MEAN Stack?”)</a></p>
+                    <p>Angular organizes interfaces into components and provides an integrated ecosystem that includes routing, forms, and dependency injection. These tools help separate interface elements from shared services and application behavior. <a href="#source-angular">(“What Is Angular?”)</a></p>
+                    <p>Angular’s integrated toolset can help on how to structure an application. The tradeoff is the number of framework concepts a new developer must learn.</p>
+                </article>
+                <article id="mern">
+                    <h3>MERN Stack</h3>
+                    <p>MERN keeps MongoDB, Express, and Node.js but replaces Angular with React. The browser interface can request data from Express endpoints, while server code reads or updates MongoDB. <a href="#source-mern">(“MERN Stack Explained”)</a></p>
+                    <p>React builds interfaces from reusable components. Components can maintain state, respond to events, and render updated content. JSX is a commonly used syntax for expressing markup within JavaScript. React’s core focuses on the interface; an application may add other tools or use a React framework for broader needs. <a href="#source-react">(“React”)</a></p>
+                </article>
+                <article id="mevn">
+                    <h3>MEVN Stack</h3>
+                    <p>MEVN uses MongoDB for storage, Express for the server application, Vue for the interface, and Node.js as the server runtime. Its main difference from MEAN and MERN is Vue. <a href="#source-mean">(“What Is the MEAN Stack?”)</a></p>
+                    <p>Vue uses declarative templates and reactivity to keep the interface synchronized with changing state. It supports gradual adoption as well as complete applications. In projects with build tooling, single-file components can combine a component’s template, logic, and styles in a <code>.vue</code> file. <a href="#source-vue">(“Introduction”)</a></p>
+                    <p>Vue’s HTML-like templates may feel familiar to someone learning web development. Flexibility still requires team conventions, and learning Vue alone does not cover the database or server responsibilities of MEVN.</p>
+                </article>
+                <article id="lamp">
+                    <h3>LAMP Stack</h3>
+                    <p>LAMP combines <strong>Linux</strong>, the operating system; <strong>Apache</strong>, the web server; <strong>MySQL</strong>, the relational database; and <strong>PHP</strong>, the server-side language used in this comparison. Some descriptions use Perl or Python for the P. <a href="#source-aws">(“What Is a LAMP Stack?”)</a></p>
+                    <p>In a typical request, Apache receives the browser’s request, PHP runs application logic and can query MySQL, and the server returns generated content. Linux hosts these server components. LAMP does not prevent the use of JavaScript in the browser. <a href="#source-aws">(“What Is a LAMP Stack?”)</a></p>
+                    <p>Unlike the three JavaScript-oriented stacks, this version of LAMP uses PHP for server logic and SQL for database queries. Developers therefore work across several languages and server components.</p>
+                </article>
+            </section>
+            <section id="shared-backend">
+                <h2 id="backend-title">Shared Backend</h2>
+                <p>For MEAN, MERN, and MEVN, the frontend sends an HTTP request to the application. Express routes the request to the appropriate server code and supports middleware for tasks such as processing requests. The server can use a MongoDB driver to retrieve or update data, then send a response to the interface. <a href="#source-express">(“Express”)</a>; <a href="#source-mean">(“What Is the MEAN Stack?”)</a></p>
+                <p>Node.js provides an asynchronous, event-driven runtime. Nonblocking input/output allows it to handle other work while waiting for operations such as network access. Long-running CPU work still requires care because blocking the event loop can delay other requests. <a href="#source-node">(“About Node.js®”)</a></p>
+            </section>
+        </main>
+        <footer id="works-cited">
+            <h2>Works Cited</h2>
+            <ul class="citations">
+                <li id="source-node">“About Node.js®.” <cite>Node.js</cite>, <a href="https://nodejs.org/en/about">https://nodejs.org/en/about</a>. Accessed 18 Oct. 2026.</li>
+                <li id="source-express">“Express.” <cite>Express</cite>, <a href="https://expressjs.com/">https://expressjs.com/</a>. Accessed 18 Oct. 2026.</li>
+                <li id="source-vue">“Introduction.” <cite>Vue.js</cite>, <a href="https://vuejs.org/guide/introduction.html">https://vuejs.org/guide/introduction.html</a>. Accessed 18 Oct. 2026.</li>
+                <li id="source-mern">“MERN Stack Explained.” <cite>MongoDB</cite>, <a href="https://www.mongodb.com/resources/languages/mern-stack">https://www.mongodb.com/resources/languages/mern-stack</a>. Accessed 18 Oct. 2026.</li>
+                <li id="source-react">“React.” <cite>React</cite>, <a href="https://react.dev/">https://react.dev/</a>. Accessed 18 Oct. 2026.</li>
+                <li id="source-aws">“What Is a LAMP Stack?” <cite>Amazon Web Services</cite>, <a href="https://aws.amazon.com/what-is/lamp-stack/">https://aws.amazon.com/what-is/lamp-stack/</a>. Accessed 18 Oct. 2026.</li>
+                <li id="source-angular">“What Is Angular?” <cite>Angular</cite>, <a href="https://angular.dev/overview">https://angular.dev/overview</a>. Accessed 18 Oct. 2026.</li>
+                <li id="source-mean">“What Is the MEAN Stack?” <cite>MongoDB</cite>, <a href="https://www.mongodb.com/resources/languages/mean-stack">https://www.mongodb.com/resources/languages/mean-stack</a>. Accessed 18 Oct. 2026.</li>
+            </ul>
+            <p>David Giron · CMP263 · Frameworks for Web Development <a href="#top">Back to top ↑</a></p>
+        </footer>
+    </body>
+</html>

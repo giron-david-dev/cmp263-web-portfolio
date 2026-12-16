@@ -1,0 +1,27 @@
+FRAMEWORKS — David Giron / CMP263
+
+FILES
+Frameworks/index.html — Complete HTML5 comparison page and MLA Works Cited
+Frameworks/styles.css — Basic page and table formatting
+Frameworks/UPLOAD-INSTRUCTIONS.txt — These instructions
+
+LOCAL PREVIEW
+Extract Frameworks-Simple.zip, then open Frameworks/index.html in a web browser.
+Keep styles.css beside index.html. No installation or build is required.
+
+PUBLISH TO YOUR PROFESSOR'S SERVER
+1. Open your FTP client and use the host, protocol, username, password, and port provided by Professor Tirrito. Do not assume the public website name is also the FTP hostname.
+2. Open the same remote folder that contains your course homepage.
+3. Upload the Frameworks folder there, preserving the capital F. Upload the extracted folder, not just the ZIP.
+4. Add the following link to the assignment list or navigation in your existing course homepage:
+   <a href="Frameworks/index.html">Frameworks: MEAN, MERN, MEVN &amp; LAMP</a>
+5. Upload the edited homepage without replacing unrelated content.
+6. Visit your actual course homepage URL, click the new link, and check the layout, navigation, comparison table, and research links. If styling is missing, confirm styles.css uploaded inside Frameworks.
+7. Submit Frameworks-Simple.zip in this Blackboard assignment. If you edit any project files, make a new ZIP of the Frameworks folder first.
+
+STATUS
+The project files are complete. Server publication, the existing homepage edit, and Blackboard submission have not been performed. They require access to your course hosting/homepage and Blackboard account.
+
+SCOPE
+Includes the four required stacks. The optional MENG bonus is not included.
+This is a static research page about stacks; it does not run those stacks.
