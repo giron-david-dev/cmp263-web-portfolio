@@ -5,14 +5,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CMP263 Web Development Workflow | David Giron</title>
 <link rel="stylesheet" href="css/styles.css">
-<script src="js/main.js" defer>
-</script>
+<script src="js/main.js" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header>
-<a class="brand" href="#home">CMP263<span>.</span>
-</a>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">☰ Menu</button>
+<a class="brand" href="#home">CMP263<span>.</span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">
+<span class="menu-icon" aria-hidden="true">☰</span> <span class="menu-label">Menu</span>
+</button>
 <nav id="main-nav" aria-label="Main navigation">
 <a href="#corvettes">Corvettes</a>
 <a href="#research">Research</a>
@@ -22,7 +23,7 @@
 <a href="#contact">Contact</a>
 </nav>
 </header>
-<main>
+<main id="main-content" tabindex="-1">
 <section class="hero" id="home">
 <div>
 <p class="eyebrow">Course portfolio / 2026</p>
@@ -31,12 +32,12 @@
 </h1>
 <p class="course-subtitle">Course Website Portfolio Project for David Giron</p>
 <p class="intro">I'm David Giron. This portfolio brings together my website projects, research, and creative work for Web Development Workflow.</p>
-<a class="button" href="#corvettes">Explore my coursework ↗</a>
+<a class="button" href="#corvettes">Explore my coursework <span aria-hidden="true">↗</span></a>
 </div>
 <figure class="portrait">
 <div class="portrait-frame">
 <div class="portrait-crop">
-<img src="images/portraits/david-giron.webp" alt="Portrait of David Giron against a white background">
+<img src="images/portraits/david-giron.webp" alt="Headshot portrait of David Giron smiling against a white background">
 </div>
 </div>
 <figcaption>
@@ -52,12 +53,12 @@
 </div>
 <article class="card corvettes-card">
 <span class="tag">Starter project / HTML</span>
-<a class="preview-link" href="corvettes/index.html" target="_blank" rel="noopener">
-<img decoding="async" class="project-preview" src="images/projects/corvettes-preview.webp" alt="Rendered preview of the Corvettes starter website" loading="lazy">
+<a class="preview-link" href="corvettes/index.html" target="_blank" rel="noopener" aria-label="Open Corvettes starter website">
+<img decoding="async" class="project-preview" src="images/projects/corvettes-preview.webp" alt="Homepage layout of the Corvettes starter website" loading="lazy">
 </a>
 <h3>Corvettes</h3>
 <p>My starter website project, exploring the foundations of building for the web.</p>
-<a href="corvettes/index.html" target="_blank" rel="noopener">Open Corvettes website ↗</a>
+<a href="corvettes/index.html" target="_blank" rel="noopener">Open Corvettes website <span aria-hidden="true">↗</span></a>
 </article>
 </section>
 <section class="section" id="research">
@@ -68,30 +69,30 @@
 <div class="grid">
 <article class="card">
 <span class="tag">Career research / DOCX</span>
-<a class="preview-link" href="images/projects/career-preview.webp" target="_blank" rel="noopener" aria-label="View Web Developer Career Report preview">
-<img decoding="async" class="project-preview" src="images/projects/career-preview.webp" alt="Rendered first-page preview of Web Developer Career Report" loading="lazy">
+<a class="preview-link" href="images/projects/career-preview.webp" target="_blank" rel="noopener" aria-label="View Web Developer Career Report full-size preview">
+<img decoding="async" class="project-preview" src="images/projects/career-preview.webp" alt="First page of the Web Developer Career Report document" loading="lazy">
 </a>
 <h3>Web Developer Career Report</h3>
 <p>A look at careers and qualifications in web development.</p>
-<a href="reports/web-developer-career.docx" download>Download report ↗</a>
+<a href="reports/web-developer-career.docx" download>Download report <span aria-hidden="true">↗</span></a>
 </article>
 <article class="card">
 <span class="tag">Technology research / DOCX</span>
-<a class="preview-link" href="images/projects/lamp-preview.webp" target="_blank" rel="noopener" aria-label="View LAMP Stack Investigative Report preview">
-<img decoding="async" class="project-preview" src="images/projects/lamp-preview.webp" alt="Rendered first-page preview of LAMP Stack Investigative Report" loading="lazy">
+<a class="preview-link" href="images/projects/lamp-preview.webp" target="_blank" rel="noopener" aria-label="View LAMP Stack Investigative Report full-size preview">
+<img decoding="async" class="project-preview" src="images/projects/lamp-preview.webp" alt="First page of the LAMP Stack Investigative Report document" loading="lazy">
 </a>
 <h3>LAMP Stack Investigative Report</h3>
 <p>Research into the technologies behind the LAMP stack.</p>
-<a href="reports/lamp-stack.docx" download>Download report ↗</a>
+<a href="reports/lamp-stack.docx" download>Download report <span aria-hidden="true">↗</span></a>
 </article>
 <article class="card">
 <span class="tag">Site planning / DOCX</span>
-<a class="preview-link" href="images/projects/sitemap-preview.webp" target="_blank" rel="noopener" aria-label="View CCM Website Sitemap Hierarchy preview">
-<img decoding="async" class="project-preview" src="images/projects/sitemap-preview.webp" alt="Rendered first-page preview of CCM Website Sitemap Hierarchy" loading="lazy">
+<a class="preview-link" href="images/projects/sitemap-preview.webp" target="_blank" rel="noopener" aria-label="View CCM Website Sitemap Hierarchy full-size preview">
+<img decoding="async" class="project-preview" src="images/projects/sitemap-preview.webp" alt="First page of the CCM Website Sitemap Hierarchy diagram" loading="lazy">
 </a>
 <h3>CCM Website Sitemap Hierarchy</h3>
 <p>A website hierarchy and sitemap planning assignment.</p>
-<a href="reports/ccm-sitemap.docx" download>Download document ↗</a>
+<a href="reports/ccm-sitemap.docx" download>Download document <span aria-hidden="true">↗</span></a>
 </article>
 </div>
 </section>
@@ -103,11 +104,11 @@
 <div class="row">
 <article class="card">
 <span class="tag">Coursework / HTML</span>
-<a class="preview-link" href="images/projects/homepage-preview.webp" target="_blank" rel="noopener" aria-label="View CMP263 Homepage preview">
-<img decoding="async" class="project-preview" src="images/projects/homepage-preview.webp" alt="Rendered first-page preview of CMP263 Homepage" loading="lazy">
+<a class="preview-link" href="images/projects/homepage-preview.webp" target="_blank" rel="noopener" aria-label="View CMP263 Homepage full-size preview">
+<img decoding="async" class="project-preview" src="images/projects/homepage-preview.webp" alt="Screenshot of the CMP263 course homepage layout" loading="lazy">
 </a>
 <h3>CMP263 Homepage</h3>
-<a href="course-homepage/index.html" target="_blank" rel="noopener">Open uploaded homepage ↗</a>
+<a href="course-homepage/index.html" target="_blank" rel="noopener">Open uploaded homepage <span aria-hidden="true">↗</span></a>
 </article>
 <article class="card">
 <span class="tag">Website collection</span>
@@ -125,12 +126,12 @@
 <div class="row">
 <article class="card">
 <span class="tag">Additional coursework / DOCX</span>
-<a class="preview-link" href="images/projects/letterhead-preview.webp" target="_blank" rel="noopener" aria-label="View CMP263 Custom Letterhead preview">
-<img decoding="async" class="project-preview" src="images/projects/letterhead-preview.webp" alt="Rendered first-page preview of CMP263 Custom Letterhead" loading="lazy">
+<a class="preview-link" href="images/projects/letterhead-preview.webp" target="_blank" rel="noopener" aria-label="View CMP263 Custom Letterhead full-size preview">
+<img decoding="async" class="project-preview" src="images/projects/letterhead-preview.webp" alt="Design layout of the CMP263 Custom Letterhead document" loading="lazy">
 </a>
 <h3>CMP263 Custom Letterhead</h3>
 <p>A supporting course document.</p>
-<a href="reports/custom-letterhead.docx" download>Download letterhead ↗</a>
+<a href="reports/custom-letterhead.docx" download>Download letterhead <span aria-hidden="true">↗</span></a>
 </article>
 <article class="card">
 <span class="tag">Creative collection</span>
@@ -146,13 +147,13 @@
 <p>Bringing the workflow together.</p>
 </div>
 <article class="featured">
-<div class="number">↗</div>
+<div class="number" aria-hidden="true">↗</div>
 <div>
 <span class="project-label">Final project / Website</span>
 <h3>The final website</h3>
 <p>A dedicated space for my completed final project.</p>
 </div>
-<a href="final-project/index.html" class="status">Open final project space ↗</a>
+<a href="final-project/index.html" class="status">Open final project space <span aria-hidden="true">↗</span></a>
 </article>
 </section>
 <section class="section" id="contact">
@@ -162,7 +163,7 @@
 <h2>Let's connect.</h2>
 <p>For questions about my coursework, contact me at my school email.</p>
 </div>
-<a href="mailto:giron.david@student.ccm.edu">giron.david@student.ccm.edu ↗</a>
+<a href="mailto:giron.david@student.ccm.edu">giron.david@student.ccm.edu <span aria-hidden="true">↗</span></a>
 </div>
 </section>
 </main>
